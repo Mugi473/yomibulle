@@ -223,7 +223,7 @@ class _CodeLiaison extends State<CodeLiaison> {
                 const SizedBox(height: 12),
                 SizedBox(width: 216, height: 216, child: code == null ? const CupertinoActivityIndicator() : CustomPaint(key: const ValueKey('qr'), painter: DessinCode(code!.code))),
                 const SizedBox(height: 12),
-                const Text('Mets l’appareil sur le même Wi-Fi, lis ce code avec son appareil photo, puis ouvre-le dans Yomibulle. Si Windows demande une autorisation, accepte pour les réseaux privés. Ce code vaut une clé : ne le partage pas.'),
+                const Text('Mets l’appareil sur le même Wi-Fi, lis ce code avec son appareil photo, puis ouvre-le dans Yomibulle. Si Windows demande une autorisation, clique sur Autoriser. Ce code vaut une clé : ne le partage pas.'),
               ]),
         actions: [
           if (code != null)
@@ -279,7 +279,7 @@ class _EnvoiCbz extends State<EnvoiCbz> {
                 const SizedBox(height: 12),
                 SizedBox(width: 216, height: 216, child: adresse == null ? const CupertinoActivityIndicator() : CustomPaint(key: const ValueKey('qr'), painter: DessinCode(adresse!))),
                 const SizedBox(height: 12),
-                const Text('Mets l’appareil sur le même Wi-Fi et lis ce code avec son appareil photo. Garde cette fenêtre ouverte pendant le téléchargement : la fermer arrête l’envoi. Si Windows demande une autorisation, accepte pour les réseaux privés.'),
+                const Text('Mets l’appareil sur le même Wi-Fi et lis ce code avec son appareil photo. Garde cette fenêtre ouverte pendant le téléchargement : la fermer arrête l’envoi. Si Windows demande une autorisation, clique sur Autoriser.'),
               ]),
         actions: [
           if (adresse != null) CupertinoDialogAction(onPressed: () => Clipboard.setData(ClipboardData(text: adresse!)), child: const Text('Copier l’adresse')),

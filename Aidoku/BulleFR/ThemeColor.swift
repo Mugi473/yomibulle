@@ -103,7 +103,8 @@ extension Color {
 }
 
 struct ThemeColorSettingsView: View {
-    @AppStorage(ThemeColor.key) private var choice = ThemeColor.start
+    /// Tenu ici : avec un point dans le nom du réglage, AppStorage ne voit pas toujours qu'il a changé.
+    @State private var choice = UserDefaults.standard.string(forKey: ThemeColor.key) ?? ThemeColor.start
 
     private var isOwn: Bool { !ThemeColor.palette.contains { $0.id == choice } }
 
@@ -111,8 +112,13 @@ struct ThemeColorSettingsView: View {
         Binding {
             Color(uiColor: ThemeColor.color(choice))
         } set: {
-            ThemeColor.choose(ThemeColor.text(ThemeColor.readable(UIColor($0))))
+            choose(ThemeColor.text(ThemeColor.readable(UIColor($0))))
         }
+    }
+
+    private func choose(_ id: String) {
+        choice = id
+        ThemeColor.choose(id)
     }
 
     var body: some View {
@@ -120,7 +126,7 @@ struct ThemeColorSettingsView: View {
             Section {
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 52), spacing: 12)], spacing: 14) {
                     ForEach(ThemeColor.palette) { item in
-                        Button { ThemeColor.choose(item.id) } label: { dot(item) }
+                        Button { choose(item.id) } label: { dot(item) }
                             .buttonStyle(.plain)
                             .accessibilityLabel(item.title)
                             .accessibilityAddTraits(item.id == choice ? .isSelected : [])

@@ -39,7 +39,7 @@ struct TranslationSettingsView: View {
             } header: {
                 Text("Gemma sur mon PC")
             } footer: {
-                Text("Sur le PC, ouvre BulleFR, puis Clés et coûts › Relier un appareil. L'app et le PC doivent être sur le même Wi-Fi.\n\nTraduction rapide : Gemma traduit en une passe. Désactivée, il relit et réécrit chaque page avec le style Libre : plus soigné, mais environ deux fois plus lent.")
+                Text("Sur le PC, ouvre Yomibulle, puis Paramètres › Liaison iPad et iPhone › Relier un appareil. L'app et le PC doivent être sur le même Wi-Fi.\n\nTraduction rapide : Gemma traduit en une passe. Désactivée, il relit et réécrit chaque page avec le style Libre : plus soigné, mais environ deux fois plus lent.")
             }
             Section {
                 NavigationLink { TranslationKeysView() } label: { Label("Clés, style et dépense", systemImage: "key") }

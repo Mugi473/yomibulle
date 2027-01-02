@@ -110,7 +110,7 @@ final class PageExchange: ObservableObject {
 
     /// La lecture et la traduction passent toujours devant.
     private var canWork: Bool {
-        !Task.isCancelled && CloudOptions.sharesPages && ReaderTranslationController.active == nil
+        !Task.isCancelled && CloudOptions.sharesPages && (isTest || ReaderTranslationController.active == nil)
             && !ChapterTranslator.shared.isRunning && UIApplication.shared.applicationState == .active
     }
 
@@ -129,8 +129,11 @@ final class PageExchange: ObservableObject {
         }
     }
 
-    /// Essai automatique : un échange complet, tout de suite.
+    /// Essai automatique : un échange complet, tout de suite, même si l'essai tient un lecteur ouvert.
+    private var isTest = false
     func exchangeNow() async {
+        isTest = true
+        defer { isTest = false }
         await exchange()
         save()
         remaining = 0

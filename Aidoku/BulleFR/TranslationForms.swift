@@ -610,7 +610,7 @@ struct ComputerLinkView: View {
         } footer: {
             Text(computer.isReady
                 ? "Choisis le modèle dans la liste des traducteurs."
-                : "Vérifie que le PC est allumé, que BulleFR y est ouvert, et que les deux sont sur le même Wi-Fi.")
+                : "Vérifie que le PC est allumé, que Yomibulle y est ouvert, et que les deux sont sur le même Wi-Fi.")
         }
         if !computer.models.isEmpty {
             Section("Modèles du PC") { ForEach(computer.models, id: \.self) { Text($0) } }
@@ -626,7 +626,7 @@ struct ComputerLinkView: View {
 
     @ViewBuilder private var unlinked: some View {
         Section {
-            Label("Sur le PC, ouvre BulleFR, puis Clés et coûts › Relier un appareil.", systemImage: "1.circle")
+            Label("Sur le PC, ouvre Yomibulle, puis Paramètres › Liaison iPad et iPhone › Relier un appareil.", systemImage: "1.circle")
             Label("Reviens à l'écran précédent et touche « Scanner le code du PC ».", systemImage: "2.circle")
             Label("La première fois, autorise l'accès au réseau local.", systemImage: "3.circle")
         } header: {
@@ -667,7 +667,7 @@ struct ComputerLinkView: View {
         guard let result = await run("Connexion au PC…", "pc-relier", ["v": code]) else { return }
         let model = result["choisi"] as? String ?? ""
         isProblem = model.isEmpty
-        message = model.isEmpty ? "Relié, mais aucun modèle n'est installé. Installe-le depuis BulleFR sur le PC." : "Relié. \(model) est prêt à servir."
+        message = model.isEmpty ? "Relié, mais aucun modèle n'est installé. Installe-le sur le PC : Paramètres › Traduction en français › IA sur ce PC." : "Relié. \(model) est prêt à servir."
         TranslationCenter.shared.settingsDidChange()
         onChange()
     }

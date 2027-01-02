@@ -14,6 +14,7 @@ import 'ecrans/bibliotheque.dart';
 import 'ecrans/cles.dart';
 import 'ecrans/commun.dart';
 import 'ecrans/convertir.dart';
+import 'ecrans/couleur.dart';
 import 'ecrans/lecteur.dart';
 import 'ecrans/lecteur_bande.dart';
 import 'ecrans/lecteur_pages.dart';
@@ -141,6 +142,12 @@ class Essai {
       await attendre(400);
     }
 
+    for (final v in ['Grille', 'Spectre', 'Curseurs']) {
+      showCupertinoDialog<void>(context: a.context, builder: (_) => Palette(couleurTheme('bleu'), vue: v)).ignore();
+      await photo('0-palette-$v');
+      Navigator.of(a.context, rootNavigator: true).pop();
+      await attendre(400);
+    }
     await montrer('a-cles', const ClesStyle());
     final services = [for (final s in (await m.reglage('cles'))['services'] as List) Service.lire(s as Map)];
     await montrer('b-service', CleService(services.first));
