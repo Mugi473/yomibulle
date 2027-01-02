@@ -1,0 +1,109 @@
+[72188:196550:0102/152844.331462:INFO:components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+
+DevTools listening on ws://127.0.0.1:9222/devtools/browser/c005ea7c-51a9-423e-b978-1af11c754a26
+Trying to load the allocator multiple times. This is *not* supported.
+[72207:196720:0102/152857.481907:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/152857.528064:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/152857.528547:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153134.785748:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153135.005375:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153135.087542:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153135.288243:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153135.392713:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153135.570397:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[72207:196720:0102/153135.645989:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[72188:196550:0102/153144.613517:ERROR:services/on_device_model/public/cpp/service_client.cc:37] Unexpected on_device_model service disconnect; reason: 1, description: Error loading backend.
+[74980:204217:0102/153148.396989:VERBOSE1:chrome/updater/updater.cc:375] Version: 157.0.8089.0, opt, ARM_64, command line: /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.108/Helpers/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --install --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[74980:204217:0102/153148.399293:VERBOSE1:chrome/updater/updater.cc:378] OS version: 27.0.1, arch: arm64, System uptime (seconds): 3277, parent pid: 72188
+[74980:204217:0102/153148.408081:VERBOSE1:chrome/updater/updater.cc:383] Available disk space in install directory (/Users/runner/Library/Application Support/Google/GoogleUpdater): 36837646336B (34.308GiB) / 203486658560B (189.512GiB)
+[74980:204217:0102/153148.408716:VERBOSE1:chrome/updater/updater.cc:387] Available disk space in temporary directory (/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/): 36837646336B (34.308GiB) / 203486658560B (189.512GiB)
+[74980:204217:0102/153148.411566:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[75000:204265:0102/153148.438192:VERBOSE1:chrome/updater/updater.cc:375] Version: 157.0.8089.0, opt, ARM_64, command line: /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.108/Helpers/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=157.0.8089.0 --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[75000:204265:0102/153148.439027:VERBOSE1:chrome/updater/updater.cc:378] OS version: 27.0.1, arch: arm64, System uptime (seconds): 3277, parent pid: 1
+[75000:204265:0102/153148.444859:VERBOSE1:chrome/updater/updater.cc:383] Available disk space in install directory (/Users/runner/Library/Application Support/Google/GoogleUpdater): 36837638144B (34.308GiB) / 203486658560B (189.512GiB)
+[75000:204265:0102/153148.444936:VERBOSE1:chrome/updater/updater.cc:387] Available disk space in temporary directory (/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/): 36837638144B (34.308GiB) / 203486658560B (189.512GiB)
+[75000:204265:0102/153148.445218:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[74980:204217:0102/153148.454334:VERBOSE1:chrome/updater/crash_reporter.cc:123] Crash handler launched and ready.
+[74980:204217:0102/153148.455854:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[74980:204217:0102/153148.455997:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[74980:204217:0102/153148.457191:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/runner/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[74980:204217:0102/153148.457640:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[74980:204217:0102/153148.460465:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:194] GetVersion
+[74980:204217:0102/153148.460506:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:460] EnsureConnecting
+[74980:204283:0102/153148.463255:VERBOSE1:chrome/updater/ipc/update_service_dialer_posix.cc:56] Failed to connect to remote mojo service, is_internal_service: 0, scope: User, no updater exists.
+[74980:204217:0102/153148.463308:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:395] OnConnected
+[74980:204217:0102/153148.463325:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:194] GetVersion
+[74980:204217:0102/153148.463336:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:460] EnsureConnecting
+[74980:204283:0102/153148.463579:VERBOSE1:chrome/updater/ipc/update_service_dialer_posix.cc:56] Failed to connect to remote mojo service, is_internal_service: 0, scope: User, no updater exists.
+[74980:204217:0102/153148.463613:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:395] OnConnected
+[74980:204217:0102/153148.463644:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:194] GetVersion
+[74980:204217:0102/153148.463657:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:460] EnsureConnecting
+[74980:204283:0102/153148.463818:VERBOSE1:chrome/updater/ipc/update_service_dialer_posix.cc:56] Failed to connect to remote mojo service, is_internal_service: 0, scope: User, no updater exists.
+[74980:204217:0102/153148.463854:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:395] OnConnected
+[74980:204283:0102/153148.774506:VERBOSE2:chrome/updater/mac/setup/mac_setup.mm:160] Skipping unnecessary update to /Users/runner/Library/LaunchAgents/com.google.GoogleUpdater.wake.plist
+[74980:204283:0102/153148.782999:VERBOSE2:chrome/updater/prefs.cc:113] CreateGlobalPrefsInternal
+[74980:204283:0102/153148.783779:VERBOSE1:chrome/updater/prefs.cc:159] UpdaterPrefsImpl (global): /Users/runner/Library/Application Support/Google/GoogleUpdater
+[74980:204290:0102/153148.783996:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a ACTIVATE START event to the history log
+[74980:204290:0102/153148.831803:VERBOSE1:chrome/updater/prefs.cc:251] Prefs committed.
+[74980:204283:0102/153148.831987:VERBOSE1:chrome/updater/prefs.cc:164] ~UpdaterPrefsImpl: /Users/runner/Library/Application Support/Google/GoogleUpdater
+[74980:204283:0102/153148.832185:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a ACTIVATE END event to the history log
+[74980:204217:0102/153148.832316:VERBOSE1:chrome/updater/ipc/update_service_internal_proxy_mojo.cc:73] Hello
+[74980:204217:0102/153150.513475:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:455] ~UpdateServiceProxyMojoImpl
+[74980:204217:0102/153150.513556:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:235] RegisterApp
+[74980:204217:0102/153150.513569:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:460] EnsureConnecting
+[74980:204217:0102/153152.044757:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:395] OnConnected
+[74980:204217:0102/153152.326917:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[74980:204217:0102/153152.326973:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:455] ~UpdateServiceProxyMojoImpl
+[74980:204217:0102/153152.327932:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[74980:204217:0102/153152.327979:VERBOSE1:chrome/updater/updater.cc:420] UpdaterMain (--install) returned 0.
+[75115:204711:0102/153153.217213:VERBOSE1:chrome/updater/updater.cc:375] Version: 157.0.8089.0, opt, ARM_64, command line: /Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake-all --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[75115:204711:0102/153153.219571:VERBOSE1:chrome/updater/updater.cc:378] OS version: 27.0.1, arch: arm64, System uptime (seconds): 3281, parent pid: 72188
+[75115:204711:0102/153153.234314:VERBOSE1:chrome/updater/updater.cc:383] Available disk space in install directory (/Users/runner/Library/Application Support/Google/GoogleUpdater): 36792852480B (34.266GiB) / 203486658560B (189.512GiB)
+[75115:204711:0102/153153.234369:VERBOSE1:chrome/updater/updater.cc:387] Available disk space in temporary directory (/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/): 36792852480B (34.266GiB) / 203486658560B (189.512GiB)
+[75115:204711:0102/153153.234445:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[75118:204718:0102/153153.262827:VERBOSE1:chrome/updater/updater.cc:375] Version: 157.0.8089.0, opt, ARM_64, command line: /Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=157.0.8089.0 --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[75118:204718:0102/153153.263429:VERBOSE1:chrome/updater/updater.cc:378] OS version: 27.0.1, arch: arm64, System uptime (seconds): 3281, parent pid: 1
+[75118:204718:0102/153153.265841:VERBOSE1:chrome/updater/updater.cc:383] Available disk space in install directory (/Users/runner/Library/Application Support/Google/GoogleUpdater): 36792840192B (34.266GiB) / 203486658560B (189.512GiB)
+[75118:204718:0102/153153.265883:VERBOSE1:chrome/updater/updater.cc:387] Available disk space in temporary directory (/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/): 36792840192B (34.266GiB) / 203486658560B (189.512GiB)
+[75118:204718:0102/153153.265944:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[75115:204711:0102/153153.267002:VERBOSE1:chrome/updater/crash_reporter.cc:123] Crash handler launched and ready.
+[75115:204711:0102/153153.267989:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[75115:204711:0102/153153.268069:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[75115:204711:0102/153153.268167:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/runner/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[75115:204711:0102/153153.268250:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[75115:204728:0102/153153.268734:VERBOSE1:chrome/updater/app/app_wakeall.cc:58] Launching `/Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake`
+[75119:204736:0102/153153.283952:VERBOSE1:chrome/updater/updater.cc:375] Version: 157.0.8089.0, opt, ARM_64, command line: /Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[75119:204736:0102/153153.284895:VERBOSE1:chrome/updater/updater.cc:378] OS version: 27.0.1, arch: arm64, System uptime (seconds): 3281, parent pid: 75115
+[75119:204736:0102/153153.293426:VERBOSE1:chrome/updater/updater.cc:383] Available disk space in install directory (/Users/runner/Library/Application Support/Google/GoogleUpdater): 36792766464B (34.266GiB) / 203486658560B (189.512GiB)
+[75119:204736:0102/153153.293474:VERBOSE1:chrome/updater/updater.cc:387] Available disk space in temporary directory (/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/): 36792766464B (34.266GiB) / 203486658560B (189.512GiB)
+[75119:204736:0102/153153.293563:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[75121:204748:0102/153153.307338:VERBOSE1:chrome/updater/updater.cc:375] Version: 157.0.8089.0, opt, ARM_64, command line: /Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=157.0.8089.0 --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[75121:204748:0102/153153.307975:VERBOSE1:chrome/updater/updater.cc:378] OS version: 27.0.1, arch: arm64, System uptime (seconds): 3281, parent pid: 1
+[75121:204748:0102/153153.320399:VERBOSE1:chrome/updater/updater.cc:383] Available disk space in install directory (/Users/runner/Library/Application Support/Google/GoogleUpdater): 36792549376B (34.266GiB) / 203486658560B (189.512GiB)
+[75121:204748:0102/153153.320443:VERBOSE1:chrome/updater/updater.cc:387] Available disk space in temporary directory (/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/): 36792549376B (34.266GiB) / 203486658560B (189.512GiB)
+[75121:204748:0102/153153.320522:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[75119:204736:0102/153153.321312:VERBOSE1:chrome/updater/crash_reporter.cc:123] Crash handler launched and ready.
+[75119:204736:0102/153153.322156:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[75119:204736:0102/153153.322264:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[75119:204736:0102/153153.322357:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/runner/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[75119:204736:0102/153153.322399:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[75119:204736:0102/153153.322638:VERBOSE1:chrome/updater/ipc/update_service_internal_proxy_mojo.cc:61] Run
+[72207:196720:0102/153155.724237:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[72188:196550:0102/153621.479361:INFO:CONSOLE:0] "Failed to create WebGPU Context Provider", source: http://127.0.0.1:50607/relais.html?t=4be1a560c1fe3f4546b79aaa846a657b (0)
+[75119:204736:0102/153655.930880:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[75119:204736:0102/153655.938866:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[75119:204736:0102/153655.938937:VERBOSE1:chrome/updater/updater.cc:420] UpdaterMain (--wake) returned 0.
+[75121:204748:0102/153655.943482:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[75121:204748:0102/153655.943571:VERBOSE1:chrome/updater/updater.cc:420] UpdaterMain (--crash-handler) returned 0.
+[75115:204728:0102/153656.199798:VERBOSE1:chrome/updater/app/app_wakeall.cc:68] `/Users/runner/Library/Application Support/Google/GoogleUpdater/157.0.8089.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake` exited 0
+[75115:204711:0102/153656.202524:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[75115:204711:0102/153656.209681:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[75115:204711:0102/153656.209748:VERBOSE1:chrome/updater/updater.cc:420] UpdaterMain (--wake-all) returned 0.
+[75118:204718:0102/153656.231239:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[75118:204718:0102/153656.231365:VERBOSE1:chrome/updater/updater.cc:420] UpdaterMain (--crash-handler) returned 0.
+[75000:204265:0102/153706.492560:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[75000:204265:0102/153706.494695:VERBOSE1:chrome/updater/updater.cc:420] UpdaterMain (--crash-handler) returned 0.
+[72208:196696:0102/153737.429108:WARNING:net/dns/dns_config_service_posix.cc:198] Failed to read DnsConfig.
+[72188:196642:0102/153737.455484:WARNING:net/dns/dns_config_service_posix.cc:198] Failed to read DnsConfig.

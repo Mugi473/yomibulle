@@ -1,0 +1,4 @@
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4758.
+Pages active:                                 116085.
+Pages inactive:                               114262.
